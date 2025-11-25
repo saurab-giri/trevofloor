@@ -1,0 +1,481 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Trevofloors\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-06-16 01:57+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.0; wp-6.8.1; php-8.2.27\n"
+"X-Domain: trevofloors"
+
+#: search.php:29
+#, php-format
+msgid "%d resultado para %s"
+msgid_plural "%d resultados para %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Description of the theme
+msgid "A  bilingual trevofloors theme."
+msgstr ""
+
+#: functions.php:37
+msgid "A carregar..."
+msgstr ""
+
+#: single-products.php:185
+msgid "About Image"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:9
+#: inc/custom-post-type/custom-post-type.php:82
+msgid "Add New"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:127
+msgid "Add New Coleçõ"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:83
+msgid "Add New Documento"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:55
+msgid "Add New Gama"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:10
+msgid "Add New Produto"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:158
+msgid "Add New Tipos"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:87
+msgid "All Documentos"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:14
+msgid "All Produto"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:77
+msgid "Button Link"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:68
+msgid "Button Text"
+msgstr ""
+
+#: single-products.php:106
+msgid "Características"
+msgstr ""
+
+#: search.php:56 functions.php:36
+#: inc/shortcodes/archive-document-shortcode.php:124
+#: inc/shortcodes/archive-product-shortcode.php:64
+#: inc/shortcodes/archive-blog.php:63
+msgid "Carregar mais"
+msgstr ""
+
+#: inc/shortcodes/archive-blog.php:19
+msgid "Categorias"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:120
+msgid "Coleçõ"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:119
+#: inc/shortcodes/archive-document-shortcode.php:19
+msgid "Coleções"
+msgstr ""
+
+#: 404.php:18
+msgid "Contactar a equipa"
+msgstr ""
+
+#: single.php:53
+msgid "Continue a explorar"
+msgstr ""
+
+#: single-products.php:148
+msgid "CTA Image"
+msgstr ""
+
+#: single-products.php:151
+msgid "CTA Image 2"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:59
+msgid "Description"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:79
+msgid "Documento"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:78
+#: inc/custom-post-type/custom-post-type.php:80
+#: inc/custom-post-type/custom-post-type.php:81
+#: inc/custom-post-type/custom-post-type.php:95
+#: inc/shortcodes/archive-document-shortcode.php:64
+msgid "Documentos"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:129
+msgid "Documentos Coleções"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:125
+msgid "Edit Coleçõ"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:85
+msgid "Edit Documento"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:53
+msgid "Edit Gama"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:12
+msgid "Edit Produto"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:156
+msgid "Edit Tipos"
+msgstr ""
+
+#: single-products.php:75
+msgid "Especificações"
+msgstr ""
+
+#: single-products.php:162
+msgid "Experimentar"
+msgstr ""
+
+#: header.php:36
+msgid "Favoritas"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:70
+msgid "Find out more"
+msgstr ""
+
+#: single-products.php:33
+msgid "GAMA"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:48
+msgid "Gama"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:47
+#: inc/shortcodes/archive-product-shortcode.php:19
+msgid "Gamas"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:79
+msgid "https://your-link.com"
+msgstr ""
+
+#: single-products.php:47
+msgid "Icon Image"
+msgstr ""
+
+#: functions.php:60
+msgid "Menu de rodapé"
+msgstr ""
+
+#: functions.php:59
+msgid "Menu Principal"
+msgstr ""
+
+#: inc/shortcodes/archive-document-shortcode.php:190
+#: inc/shortcodes/archive-document-shortcode.php:257
+msgid "Nenhum documento encontrado."
+msgstr ""
+
+#: inc/shortcodes/archive-blog.php:103 inc/shortcodes/archive-blog.php:143
+msgid "Nenhum post encontrado."
+msgstr ""
+
+#: inc/shortcodes/home-blog-shortcode.php:97
+msgid "Nenhum post relacionado encontrado."
+msgstr ""
+
+#: inc/shortcodes/archive-product-shortcode.php:112
+#: inc/shortcodes/archive-product-shortcode.php:160
+msgid "Nenhum produto encontrado."
+msgstr ""
+
+#: inc/shortcodes/home-blog-shortcode.php:189
+msgid "Nenhum produto relacionado encontrado."
+msgstr ""
+
+#: search.php:46
+msgid "Nenhum resultado encontrado."
+msgstr ""
+
+#: inc/shortcodes/archive-product-shortcode.php:49
+#: inc/shortcodes/home-blog-shortcode.php:52
+#: inc/shortcodes/home-blog-shortcode.php:128
+msgid "Nenhuma categoria encontrada."
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:84
+msgid "New Documento"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:128
+msgid "New Gama Coleçõ"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:56
+msgid "New Gama Name"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:159
+msgid "New Gama Tipos"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:11
+msgid "New Produto"
+msgstr ""
+
+#: inc/shortcodes/archive-blog.php:48
+msgid "No categories found."
+msgstr ""
+
+#: inc/shortcodes/archive-document-shortcode.php:56
+msgid "No collections found."
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:91
+msgid "No Documentos found in Trash."
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:90
+msgid "No Documentos found."
+msgstr ""
+
+#: single-products.php:61
+msgid "No featured image set."
+msgstr ""
+
+#: index.php:9
+msgid "No posts found."
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:18
+msgid "No produtos found in Trash."
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:17
+msgid "No produtos found."
+msgstr ""
+
+#: inc/shortcodes/archive-document-shortcode.php:109
+msgid "No types found."
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:123
+msgid "Parent Coleçõ"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:124
+msgid "Parent Coleçõ:"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:89
+msgid "Parent Documento:"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:51
+msgid "Parent Gama"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:52
+msgid "Parent Gama:"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:16
+msgid "Parent Produto:"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:154
+msgid "Parent Tipos"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:155
+msgid "Parent Tipos:"
+msgstr ""
+
+#: search.php:9 header.php:70
+msgctxt "placeholder"
+msgid "Search..."
+msgstr ""
+
+#: 404.php:12
+msgid ""
+"Pode continuar a navegação pelas nossas gamas ou contactar a equipa Trevo."
+msgstr ""
+
+#: header.php:41
+msgid "Procurar"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:6
+#: inc/custom-post-type/custom-post-type.php:22
+msgid "Produto"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:57
+msgid "Produto Gamas"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:5
+#: inc/custom-post-type/custom-post-type.php:7
+#: inc/custom-post-type/custom-post-type.php:8
+msgid "Produtos"
+msgstr ""
+
+#: single-products.php:223
+msgid "Produtos semelhantes"
+msgstr ""
+
+#: search.php:28
+msgid "Resultados da pesquisa"
+msgstr ""
+
+#: header.php:61
+msgid "Search"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:121
+msgid "Search Coleções"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:88
+msgid "Search Documentos"
+msgstr ""
+
+#: search.php:8 header.php:58 header.php:69
+msgid "Search for:"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:49
+msgid "Search Gamas"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:15
+msgid "Search Produtos"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:152
+msgid "Search Tipos"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:61
+msgid "Short Description"
+msgstr ""
+
+#: header.php:32
+msgid "Simulador"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:86
+#: custom-widget/widgets/live-on-slider.php:48
+msgid "Slide Items"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:51
+#: custom-widget/widgets/live-on-slider.php:40
+msgid "Slider Title"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:30
+#: custom-widget/widgets/live-on-slider.php:30
+msgid "Slides"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:151
+msgid "tipo"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:150
+#: inc/custom-post-type/custom-post-type.php:160
+msgid "Tipos de documentos"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:122
+msgid "todos Coleções"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:50
+msgid "todos Gamas"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:153
+msgid "todos Tipos"
+msgstr ""
+
+#: custom-widget/widgets/live-on-slider.php:15
+msgid "Trevo Live On Slider"
+msgstr ""
+
+#: custom-widget/widgets/trevo-slider.php:15
+msgid "Trevo Slider"
+msgstr ""
+
+#. Name of the theme
+#. Author of the theme
+msgid "Trevofloors"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:126
+msgid "Update Coleçõ"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:54
+msgid "Update Gama"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:157
+msgid "Update Tipos"
+msgstr ""
+
+#: 404.php:11
+msgid "Ups.. Página não encontrada."
+msgstr ""
+
+#: template-parts/content-search.php:14
+#: inc/shortcodes/archive-product-shortcode.php:108
+#: inc/shortcodes/archive-product-shortcode.php:156
+#: inc/shortcodes/archive-blog.php:99 inc/shortcodes/archive-blog.php:139
+#: inc/shortcodes/home-blog-shortcode.php:88
+#: inc/shortcodes/home-blog-shortcode.php:179
+msgid "Ver mais"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:86
+msgid "View Documento"
+msgstr ""
+
+#: inc/custom-post-type/custom-post-type.php:13
+msgid "View Produto"
+msgstr ""
+
+#: 404.php:15
+msgid "Voltar ao início"
+msgstr ""
